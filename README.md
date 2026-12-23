@@ -4,6 +4,8 @@ A 3D-printed bolus for radiotherapy, designed from a CT scan and tested in Geant
 
 **Status:** planning. The code here is still the Geant4 B1 example, set up as a starting point.
 
+The full plan is in [BRIEF.md](BRIEF.md).
+
 ## Build and run
 
 Needs Geant4 11.4 with visualization.
